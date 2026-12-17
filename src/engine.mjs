@@ -1,5 +1,5 @@
 // Credit One Bank AJO campaign/journey/custom-action/waterfall proof (synthetic only).
-// Pattern: initial-days bank project work (Aug 2024-Nov 2026 context) where
+// Pattern: initial-days bank project work (Aug 2024–Present context) where
 // campaigns and event/audience-qualification journeys, custom actions, and
 // CJA waterfall reporting had to agree before volume. No bank/client name,
 // no client data, no platform calls, no measured production metrics.

@@ -1,5 +1,5 @@
 
-# Credit One Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Aug 2024–Nov 2026
+# Credit One Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Aug 2024–Present
 
 ![Tests](https://img.shields.io/badge/tests-14-brightgreen) ![Synthetic](https://img.shields.io/badge/data-synthetic%20only-orange)
 
@@ -58,7 +58,7 @@ npm test    # 14 deterministic engine tests
 
 ## Resume skill mapping
 
-AJO/CJA Developer work at Credit One Bank (Aug 2024–Nov 2026): AJO
+AJO/CJA Developer work at Credit One Bank (Aug 2024–Present): AJO
 campaigns and event-based / audience-qualification journeys with custom
 actions, consent/suppression and frequency controls, and CJA waterfall
 reports/dashboards reconciling entry, qualification, suppression, send,
