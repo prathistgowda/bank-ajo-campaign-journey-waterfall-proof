@@ -1,0 +1,19 @@
+{
+  "name": "bank-ajo-campaign-journey-waterfall-proof",
+  "version": "1.0.0",
+  "description": "Synthetic expert proof: generic bank AJO campaigns, journeys, custom actions and CJA waterfall reconciliation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Prathist Gowda Ashwath Narayana",
+  "keywords": [
+    "adobe-journey-optimizer",
+    "adobe-experience-platform",
+    "customer-journey-analytics",
+    "custom-actions",
+    "waterfall-reporting"
+  ],
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
