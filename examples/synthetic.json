@@ -1,0 +1,34 @@
+{
+  "note": "Labelled synthetic fixture only. Generic bank pattern; no bank/client name, no client data.",
+  "campaigns": [
+    {
+      "name": "card-activation-campaign",
+      "audience": "new-cardholders-qualified",
+      "consentCheckedAt": "send"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "application-to-activation-journey",
+      "entry": "audience-qualification",
+      "exit": "activated-or-optout"
+    }
+  ],
+  "customActions": [
+    {
+      "name": "secure-message-handoff",
+      "idempotencyKey": "journey-instance+step",
+      "errorPath": "hold-and-alert"
+    }
+  ],
+  "waterfall": {
+    "entered": 10000,
+    "qualified": 8200,
+    "suppressed": 700,
+    "sent": 7300,
+    "delivered": 7050,
+    "bounced": 180,
+    "converted": 410,
+    "countBasis": "person"
+  }
+}
