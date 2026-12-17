@@ -1,20 +1,19 @@
 
-# Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Aug 2024–Nov 2026
+# Credit One Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Aug 2024–Nov 2026
 
 ![Tests](https://img.shields.io/badge/tests-14-brightgreen) ![Synthetic](https://img.shields.io/badge/data-synthetic%20only-orange)
 
-**Live demo (after publish):** https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/
+**Live demo:** https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/
 
 ## What this is
 
-A deterministic, synthetic proof engine for the initial-days bank pattern:
+A deterministic, synthetic proof engine for the initial-days Credit One Bank pattern:
 AJO campaigns and event / audience-qualification journeys doing the customer
-work, custom actions handing off to surrounding bank systems, and CJA
+work, custom actions handing off to surrounding systems, and CJA
 waterfall reporting proving what actually happened — entered, qualified,
 suppressed, sent, delivered, bounced, engaged, converted.
 
-Generic financial-services context only. **No bank or client name, no client
-data, no confidential details, no measured production metrics.** Every number
+**Credit One Bank is named as project context only. No bank/client data, code, confidential details, measured production metrics or official endorsement.** Every number
 in the demo and fixtures is labelled synthetic.
 
 ## What it checks
@@ -59,7 +58,7 @@ npm test    # 14 deterministic engine tests
 
 ## Resume skill mapping
 
-AJO/CJA Developer work in financial services (Aug 2024–Nov 2026): AJO
+AJO/CJA Developer work at Credit One Bank (Aug 2024–Nov 2026): AJO
 campaigns and event-based / audience-qualification journeys with custom
 actions, consent/suppression and frequency controls, and CJA waterfall
 reports/dashboards reconciling entry, qualification, suppression, send,

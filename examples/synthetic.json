@@ -1,5 +1,5 @@
 {
-  "note": "Labelled synthetic fixture only. Generic bank pattern; no bank/client name, no client data.",
+  "note": "Labelled synthetic fixture only. Credit One Bank project pattern; company named as context only, no client data.",
   "campaigns": [
     {
       "name": "card-activation-campaign",

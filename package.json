@@ -1,7 +1,7 @@
 {
   "name": "bank-ajo-campaign-journey-waterfall-proof",
   "version": "1.0.0",
-  "description": "Synthetic expert proof: generic bank AJO campaigns, journeys, custom actions and CJA waterfall reconciliation.",
+  "description": "Synthetic expert proof: Credit One Bank AJO campaigns, journeys, custom actions and CJA waterfall reconciliation.",
   "type": "module",
   "license": "MIT",
   "author": "Prathist Gowda Ashwath Narayana",
