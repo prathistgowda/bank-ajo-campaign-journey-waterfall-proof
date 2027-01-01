@@ -1,15 +1,19 @@
 {
   "name": "bank-ajo-campaign-journey-waterfall-proof",
   "version": "1.0.0",
-  "description": "Synthetic expert proof: Credit One Bank AJO campaigns, journeys, custom actions and CJA waterfall reconciliation.",
+  "description": "Synthetic proof engine for AJO campaigns, journeys and custom actions with person-based CJA waterfall reconciliation: send-time consent, idempotency, named denominators. 14 tests, live demo. Company named as project context only.",
   "type": "module",
   "license": "MIT",
   "author": "Prathist Gowda Ashwath Narayana",
   "keywords": [
-    "adobe-journey-optimizer",
     "adobe-experience-platform",
-    "customer-journey-analytics",
+    "adobe-journey-optimizer",
+    "consent-management",
     "custom-actions",
+    "customer-journey-analytics",
+    "identity-resolution",
+    "javascript",
+    "marketing-technology",
     "waterfall-reporting"
   ],
   "scripts": {
