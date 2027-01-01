@@ -19,5 +19,6 @@
   "scripts": {
     "start": "python3 -m http.server 4173",
     "test": "node --test tests/*.test.mjs"
-  }
+  },
+  "homepage": "https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/"
 }
