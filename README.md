@@ -7,7 +7,7 @@
 
 ## What this is
 
-A deterministic, synthetic proof engine for the production Credit One Bank pattern:
+A deterministic, synthetic proof engine for the Credit One Bank project pattern:
 AJO campaigns and event / audience-qualification journeys doing the customer
 work, custom actions handing off to surrounding systems, and CJA
 waterfall reporting proving what actually happened — entered, qualified,
